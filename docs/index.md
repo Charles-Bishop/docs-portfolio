@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Technical Writing Portfolio
 
 Welcome to a docs-as-code technical writing portfolio.

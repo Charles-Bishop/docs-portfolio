@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Charles Bishop
 
 **Senior Technical Writer · Docs-as-Code · Knowledge Management & Enablement**

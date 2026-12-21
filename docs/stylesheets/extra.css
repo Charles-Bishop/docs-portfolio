@@ -1,0 +1,12 @@
+.md-header__button.md-logo {
+  padding: 0.2rem;
+  margin-right: 0.6rem;
+  flex-shrink: 0;
+}
+
+.md-header__button.md-logo img {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
