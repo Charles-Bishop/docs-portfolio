@@ -21,9 +21,13 @@ Each sample includes a short project context    overview explaining the audience
     * **Focus:** Conceptual overviews, step-by-step configuration guides, release notes, and UX writing (drafting and reviewing new software UI strings, including error messages and success responses)
     * **Link:** [View live YouTrack documentation](https://www.jetbrains.com/help/youtrack/server/)
 
-### Prior Startup Documentation & UX Writing *(Archived)*
+### Prior Startup Documentation & UX Writing (Archived)
 
-Earlier in my career, I built and led documentation from scratch for two software startups, establishing information architecture, style conventions, and self-service knowledge bases from early product releases through scale. At both companies, I also handled UX writing by drafting and reviewing all new UI strings, including error states and success notifications. Both companies have since sunsetted their products and public documentation sites, so the shadow samples below recreate representative structures using a fictitious product (**TaskFlow**) with zero proprietary material.
+Before JetBrains, I built and owned documentation programs from the ground up at two enterprise software startups. Although the original documentation portals are no longer publicly hosted, these roles shaped how I partner with engineering and design teams to turn complex technical systems into clear user resources.
+
+* **Datameer (Big Data Analytics Platform):** Joined shortly after launch and served as the sole technical writer for the first three years. Built the documentation site from scratch on self-hosted Atlassian Confluence, applying custom styling and structure to match the product. As the company scaled, I directed documentation workflows alongside a second technical writer for two years before returning to solo ownership, partnering closely with the design team to keep UI copy and help content aligned.
+* **Automation Hero (IDP & RPA Enterprise Platform):** Joined near inception and stayed through the company's wind-down. Initially built the documentation portal on Atlassian Confluence Cloud with custom plugins, then led my first docs-as-code transition as the practice gained momentum: I researched, learned, and rebuilt the entire portal on MkDocs backed by a Jenkins CI/CD pipeline. Alongside product docs, I owned UX writing for in-app interface strings, ensuring clarity and consistency across automated workflow screens.
+* **Cross-Functional Collaboration:** Across both startups and my current work at JetBrains, I have partnered directly with distributed international engineering teams. A core part of my role involves interviewing developers across time zones, translating complex technical logic into structured documentation, and verifying that in-product copy matches actual software behavior.
 
 ---
 
