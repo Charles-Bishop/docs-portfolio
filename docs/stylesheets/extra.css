@@ -10,3 +10,10 @@
   border-radius: 50%;
   object-fit: cover;
 }
+
+@media screen and (min-width: 600px) {
+  .md-typeset .grid.cards.cards-2col > ul {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
