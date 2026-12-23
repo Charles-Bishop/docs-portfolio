@@ -1,51 +1,37 @@
 ---
 hide:
-  - navigation
+- navigation
 ---
 
 # Charles Bishop
 
-**Senior Technical Writer | Docs-as-Code | Knowledge Management & Enablement**
+Nobody reads docs for fun. Good documentation gets you the answer and gets out of the way.
 
-I bring **15 years of experience** turning complex software and technical workflows into clear, structured, actionable documentation across startups and global engineering organizations. Currently, I write product documentation and UX microcopy (including error and success states) for **YouTrack** at **JetBrains**, working inside automated **docs-as-code** pipelines to support software and non-software teams, project managers, and system and workspace administrators.
+Over the last 15 years, I have moved from writing standalone manuals to building docs-as-code systems, UX microcopy, and automated content pipelines inside complex software teams.
 
-## What I Do Best
+## How I Work
 
-I bridge engineering, product, design, and end users by building scalable documentation systems, sharp in-product UX copy, and reliable workflows that reduce friction and support tickets. Across distributed international teams, a core part of my work is interviewing developers across time zones, translating technical behavior into accurate docs, and verifying that UI strings match reality.
+- **I think like a builder, not just a writer.** At **JetBrains (YouTrack)**, I author structured `.topic` (XML) documentation and in-product UX microcopy inside a Git and GitHub workflow, shipped through TeamCity CI/CD pipelines. Across past roles, I have also built and migrated Markdown documentation portals backed by Git and automated deployment pipelines. If a workflow has repetitive, error-prone manual steps, I look for a way to template or automate it.
+- **I bridge technical depth and business reality.** With an MBA in Small and Medium Enterprise Development and a background in Business Management, I do not write in a vacuum. I care about support ticket volume, onboarding friction, and whether a user can solve their problem in 30 seconds without emailing anyone.
+- **I value directness over jargon.** Good documentation respects the reader's time. So does good collaboration. I ask sharp questions, verify behavior directly instead of guessing, and prefer plain language over corporate filler.
 
-## Experience Highlights
+## Technical Writing Has Changed. So Have I.
 
-* **JetBrains (YouTrack):** Authoring product documentation in structured `.topic` (XML) source files alongside UX writing (error states, confirmations, and microcopy) in a docs-as-code workflow for cross-functional workspaces and administrators.
-* **Automation Hero (IDP & RPA Platform):** Joined near inception and stayed through wind-down. Built the initial portal on Confluence Cloud with custom plugins, owned in-app UX strings, and researched, learned, and rebuilt the portal on MkDocs backed by a Jenkins CI/CD pipeline.
-* **Datameer (Big Data Analytics Platform):** Spent 7 years building and owning documentation from scratch, starting as the sole writer on a customized on-prem Confluence setup, coordinating standards alongside a second writer for two years, and partnering with design on UI copy and help alignment.
+The idea of a technical writer who simply receives a spec and types up a manual is outdated. AI has reshaped how product knowledge is drafted, structured, and delivered, and the pace of that shift is only accelerating.
 
-## Core Strengths
+That does not make technical writers less important. It changes where the real value sits.
 
-* **Docs-as-Code & CI/CD:** End-to-end ownership of structured authoring across `.topic` (XML) and Markdown, Git/GitHub version control, automated linting, PR reviews, and static site deployments (evolving from Jenkins pipelines to GitHub Actions).
-* **Information Architecture & KM:** Structuring product docs, internal knowledge bases, and SOPs so new users, project managers, and workspace administrators can find answers quickly.
-* **Product & UX Writing:** Writing procedural guides, conceptual overviews, release notes, and actionable error/success microcopy in close partnership with engineers and designers.
-* **Enablement & Workflow Ops:** Standardizing templates, style guides, and cross-functional review loops that keep distributed teams aligned and shipping.
+Today, I treat documentation like an engineered system designed for both **human readers and AI retrieval**. I build and maintain the automated docs-as-code pipelines that keep content moving, use AI tooling to accelerate drafting and metadata, and apply 15 years of product and editorial judgment to verify every output before it reaches a customer. Generated content is fast, but someone still has to guarantee it is accurate, safe, and actually matches how the product behaves.
 
-## Technical Stack & Tools
+## Why Hire Me
 
-| Domain | Tools & Technologies |
-| --- | --- |
-| **Authoring & Static Sites** | `.topic` (XML), Markdown, MkDocs (Material), IntelliJ IDEA, Visual Studio Code |
-| **Version Control & Automation** | Git, GitHub, GitHub Actions, GitHub Pages, Jenkins, CI/CD pipelines |
-| **Platforms & CMS History** | YouTrack docs, Atlassian Confluence (on-prem & cloud) |
-| **Quality, Linting & Tracking** | Write-Good linter, Docs-as-Code PR reviews, YouTrack |
-| **Visuals & Diagramming** | Mermaid.js, GIMP, structured UI screenshots |
-| **Languages** | English (Native), German (B1) |
+Teams bring me in when they need someone who can ramp up quickly without hand-holding. I am just as comfortable interviewing engineers across time zones and reviewing pull requests as I am auditing a chaotic knowledge base and designing a clean structure from scratch.
 
-## Education
+I am currently looking for my next stable role in **technical writing, UX writing, knowledge management, enablement, or workflow operations** (remote, hybrid, or on-site).
 
-* **MBA in Small and Medium Enterprise Development**, German university (2011)
-* **Bachelor of Science in Business Management** (2002)
+## Let's Talk
 
-## Let's Connect
+If your team needs clear documentation, sharper product copy, or someone who can bring order to messy internal workflows, I would love to hear what you are building.
 
-I am open to stable, English-speaking opportunities in **technical writing, UX writing, knowledge management, enablement, or workflow operations** (remote, hybrid, or on-site).
-
-* **GitHub:** [github.com/Charles-Bishop](https://github.com/Charles-Bishop)
-* **Portfolio:** [charles-bishop.github.io/docs-portfolio](https://charles-bishop.github.io/docs-portfolio)
-* **LinkedIn:** [linkedin.com/in/charles-bishop](https://www.linkedin.com/in/charles-bishop-90b5178/)
+- **GitHub:** [github.com/Charles-Bishop](https://github.com/Charles-Bishop)
+- **LinkedIn:** [linkedin.com/in/charles-bishop-90b5178](https://www.linkedin.com/in/charles-bishop-90b5178/)
