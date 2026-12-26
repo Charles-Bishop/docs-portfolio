@@ -4,79 +4,58 @@ hide:
   - toc
 ---
 
+<div class="hero-banner" markdown>
+
 # Clear docs. Better UX. Zero guesswork.
 
-I am **Charles Bishop**, a Senior Technical Writer with **15 years of experience** turning complex software into documentation, in-product copy, and scalable workflows that actually help people get work done.
+<p class="hero-sub">
+<strong>Charles Bishop</strong> · Senior Technical Writer · 15 years turning complex software into documentation, UX copy, and docs-as-code systems that work. Currently at <strong>JetBrains (YouTrack)</strong>.
+</p>
 
-From early-stage startups to global engineering teams at **JetBrains**, I step into ambiguous products, interview international developers, and build reliable content systems from the ground up.
+[View Writing Samples](writing-samples.md){ .md-button .md-button--primary } [See My Workflow](workflow.md){ .md-button } [About Me](about.md){ .md-button }
 
-[About Me](about.md){ .md-button .md-button--primary } [View Writing Samples](writing-samples.md){ .md-button } [See My Workflow](workflow.md){ .md-button }
+</div>
 
-## What I Bring to Your Team
+## What I Bring (and Where I've Done It)
 
 <div class="grid cards cards-2col" markdown>
 
--   :material-xml: **Structured Authoring**
+-   :material-rocket-launch-outline: **Enterprise & Dev Tools Docs (JetBrains YouTrack)**
 
     ---
 
-    Experienced in enterprise documentation workflows, spanning JetBrains Writerside (XML-based `.topic` authoring) and MkDocs (Markdown-based `.md` authoring and static site generation).
+    Authoring structured `.topic` (XML), API documentation, and in-product UX microcopy for software teams, non-software teams, project managers, and workspace administrators.
 
-
-
--   :material-source-branch: **Docs-as-Code & CI/CD**
+-   :material-source-branch: **Docs-as-Code & Migrations**
 
     ---
 
-    I do not just write docs; I build the engine behind them. Experienced migrating legacy wikis to automated Git, Jenkins, and GitHub Actions workflows.
+    I do not just write docs; I build the engine behind them. Built documentation portals from scratch and migrated legacy wikis to automated Git, MkDocs, Jenkins, and GitHub Actions workflows.
 
 -   :material-message-text-outline: **Product & UX Writing**
 
     ---
 
-    Crisp error states, confirmations, and interface microcopy that guide users in the moment and keep support queues quiet.
+    Crisp error states, confirmations, and interface microcopy that guide users in the moment, reduce friction, and keep support queues quiet.
 
--   :material-sitemap-outline: **Enablement & Operations**
+-   :material-briefcase-outline: **Business & Operations Lens (MBA)**
 
     ---
 
-    Information architecture, templates, and cross-functional review loops that keep engineering, product, and design aligned.
+    Information architecture, templates, and cross-functional review loops aligned with measurable goals like faster onboarding, clearer processes, and lower support load.
 
 </div>
 
-## Track Record That Speaks for Itself
+<div class="cta-footer" markdown>
 
-<div class="grid cards" markdown>
-
--   :material-rocket-launch-outline: **JetBrains (YouTrack)**
-
-    ---
-
-    **Current | Global Dev Tools**
-
-    Authoring product documentation in structured `.topic` (XML), API documentation, and in-product UX microcopy for software teams, non-software teams, project managers, and workspace administrators.
-
--   :material-briefcase-outline: **Business & Operational Foundation**
-
-    ---
-
-    **MBA in Small & Medium Enterprise Development**
-
-    I approach documentation and UX through a business lens, aligning information architecture, internal workflows, and product copy with measurable goals like faster onboarding, clearer processes, and lower support load.
-
--   :material-layers-outline: **Prior Startup & Enterprise Experience**
-
-    ---
-
-    **15 Years | Early-Stage to Global Scale**
-
-    Built documentation portals from scratch, led wiki-to-docs-as-code migrations (MkDocs & CI/CD), established team standards, and partnered closely with engineering and design. *(Full work history available on [LinkedIn](https://linkedin.com/in/charles-bishop).)*
-
+<div class="cta-copy">
+<span class="cta-kicker">AVAILABLE FOR FULL-TIME ROLES</span>
+<strong>Open to What's Next:</strong> Technical writing, UX writing, knowledge management, or enablement (remote, hybrid, or on-site).
 </div>
 
-## Ready to Work Together?
+<div class="cta-actions">
+<a href="https://github.com/Charles-Bishop" class="md-button">GitHub</a>
+<a href="https://www.linkedin.com/in/charles-bishop-90b5178/" class="md-button md-button--primary">LinkedIn</a>
+</div>
 
-I am looking for my next stable, English-speaking role in **technical writing, UX writing, knowledge management, enablement, or workflow operations** (remote, hybrid, or on-site).
-
-* **GitHub:** [github.com/Charles-Bishop](https://github.com/Charles-Bishop)
-* **LinkedIn:** [linkedin.com/in/charles-bishop](https://www.linkedin.com/in/charles-bishop-90b5178/)
+</div>

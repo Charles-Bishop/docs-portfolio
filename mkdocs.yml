@@ -1,6 +1,6 @@
 site_name: Charles Bishop | Documentation & UX Writing
 site_description: A docs-as-code portfolio for technical writing samples and workflows.
-repo_url: https://github.com/Charles-Bishop/docs-portfolio
+# repo_url: https://github.com/Charles-Bishop/docs-portfolio
 
 theme:
   name: material
@@ -37,9 +37,9 @@ theme:
 
 nav:
   - Home: index.md
-  - About: about.md
   - Writing Samples: writing-samples.md
   - Workflow: workflow.md
+  - About: about.md
 
 plugins:
   - search
