@@ -4,58 +4,103 @@ hide:
   - toc
 ---
 
-<div class="hero-banner" markdown>
+<div class="page">
+<input type="radio" name="view" id="view-published" checked>
+<label for="view-published">Published</label>
+<input type="radio" name="view" id="view-source">
+<label for="view-source">Source</label>
 
-# Clear docs. Better UX. Zero guesswork.
+<div class="page-published">
+<div class="hero">
 
-<p class="hero-sub">
-<strong>Charles Bishop</strong> · Senior Technical Writer · 15 years turning complex software into documentation, UX copy, and docs-as-code systems that work. Currently at <strong>JetBrains (YouTrack)</strong>.
-</p>
+<div class="hero-text">
+<div class="hero-copy">
+<h1>Clear docs. Better UX.<br>Zero guesswork.</h1>
+<p><strong>Charles Bishop</strong> · Senior Technical Writer · 15 years turning complex software into documentation, UX copy, and docs-as-code and AI workflows that work. Currently at <strong>JetBrains (YouTrack)</strong>.</p>
+</div>
 
-[View Writing Samples](writing-samples.md){ .md-button .md-button--primary } [See My Workflow](workflow.md){ .md-button } [About Me](about.md){ .md-button }
+<div class="hero-actions">
+<a href="writing-samples/" class="md-button md-button--primary">View Writing Samples</a>
+<span>Available for full-time roles</span>
+</div>
+</div>
+
+<img class="hero-photo" src="assets/profile.png" alt="Charles Bishop">
 
 </div>
 
-## What I Bring (and Where I've Done It)
+<h2>What I Do</h2>
 
-<div class="grid cards cards-2col" markdown>
-
--   :material-rocket-launch-outline: **Enterprise & Dev Tools Docs (JetBrains YouTrack)**
-
-    ---
-
-    Authoring structured `.topic` (XML), API documentation, and in-product UX microcopy for software teams, non-software teams, project managers, and workspace administrators.
-
--   :material-source-branch: **Docs-as-Code & Migrations**
-
-    ---
-
-    I do not just write docs; I build the engine behind them. Built documentation portals from scratch and migrated legacy wikis to automated Git, MkDocs, Jenkins, and GitHub Actions workflows.
-
--   :material-message-text-outline: **Product & UX Writing**
-
-    ---
-
-    Crisp error states, confirmations, and interface microcopy that guide users in the moment, reduce friction, and keep support queues quiet.
-
--   :material-briefcase-outline: **Business & Operations Lens (MBA)**
-
-    ---
-
-    Information architecture, templates, and cross-functional review loops aligned with measurable goals like faster onboarding, clearer processes, and lower support load.
-
+<div class="skills">
+<div>
+<h3>Dev Tools Docs &amp; UX Writing (JetBrains YouTrack)</h3>
+<p>Authoring in Markdown and structured <code>.topic</code> (XML), writing API documentation and in-product UX microcopy for software teams, non-software teams, project managers, and workspace administrators. Crisp error states and confirmations guide users in the moment, reduce friction, and keep support queues quiet.</p>
+</div>
+<div>
+<h3>AI &amp; Agent Workflows</h3>
+<p>I connected an AI agent to the YouTrack documentation repositories and codebase through MCP, so documentation is built from the actual code. I also created repeatable agent skills that I and others use for documentation and microcopy.</p>
+</div>
+<div>
+<h3>Docs-as-Code &amp; Migrations</h3>
+<p>I do not just write docs; I build the engine behind them. Built documentation portals from scratch and migrated legacy wikis to automated Git, MkDocs, Jenkins, and GitHub Actions workflows.</p>
+</div>
+<div>
+<h3>Business &amp; Operations Lens (MBA)</h3>
+<p>Information architecture, templates, and cross-functional review loops aligned with measurable goals like faster onboarding, clearer processes, and lower support load.</p>
+</div>
 </div>
 
-<div class="cta-footer" markdown>
-
-<div class="cta-copy">
-<span class="cta-kicker">AVAILABLE FOR FULL-TIME ROLES</span>
-<strong>Open to What's Next:</strong> Technical writing, UX writing, knowledge management, or enablement (remote, hybrid, or on-site).
-</div>
-
-<div class="cta-actions">
+<div class="contact">
+<p><strong>Open to What's Next:</strong> Technical and UX writing, content and knowledge engineering, developer education, or enablement, especially where documentation meets AI (remote, hybrid, or on-site).</p>
+<div>
 <a href="https://github.com/Charles-Bishop" class="md-button">GitHub</a>
 <a href="https://www.linkedin.com/in/charles-bishop-90b5178/" class="md-button md-button--primary">LinkedIn</a>
 </div>
+</div>
+</div>
 
+<div class="page-source">
+<pre><code># Clear docs. Better UX. Zero guesswork.
+
+**Charles Bishop** · Senior Technical Writer · 15 years turning complex software
+into documentation, UX copy, and docs-as-code and AI workflows that work.
+Currently at **JetBrains (YouTrack)**.
+
+[View Writing Samples](writing-samples.md)
+**Available for full-time roles**
+
+## What I Do
+
+### Dev Tools Docs &amp; UX Writing (JetBrains YouTrack)
+
+Authoring in Markdown and structured `.topic` (XML), writing API documentation
+and in-product UX microcopy for software teams, non-software teams, project
+managers, and workspace administrators. Crisp error states and confirmations
+guide users in the moment, reduce friction, and keep support queues quiet.
+
+### AI &amp; Agent Workflows
+
+I connected an AI agent to the YouTrack documentation repositories and codebase
+through MCP, so documentation is built from the actual code. I also created
+repeatable agent skills that I and others use for documentation and microcopy.
+
+### Docs-as-Code &amp; Migrations
+
+I do not just write docs; I build the engine behind them. Built documentation
+portals from scratch and migrated legacy wikis to automated Git, MkDocs,
+Jenkins, and GitHub Actions workflows.
+
+### Business &amp; Operations Lens (MBA)
+
+Information architecture, templates, and cross-functional review loops aligned
+with measurable goals like faster onboarding, clearer processes, and lower
+support load.
+
+**Open to What's Next:** Technical and UX writing, content and knowledge
+engineering, developer education, or enablement, especially where documentation
+meets AI (remote, hybrid, or on-site).
+
+[GitHub](https://github.com/Charles-Bishop)
+[LinkedIn](https://www.linkedin.com/in/charles-bishop-90b5178/)</code></pre>
+</div>
 </div>
