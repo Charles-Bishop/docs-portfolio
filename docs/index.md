@@ -38,7 +38,7 @@ hide:
 </div>
 <div>
 <h3>AI &amp; Agent Workflows</h3>
-<p>I connected an AI agent to the YouTrack documentation repositories and codebase through MCP, so documentation is built from the actual code. I also created repeatable agent skills that I and others use for documentation and microcopy.</p>
+<p>I connected an AI agent to the YouTrack documentation repositories and codebase, so documentation is built from the actual code, and used MCP to let it read and interact with YouTrack issues. I also created repeatable agent skills that I and others use for documentation and microcopy.</p>
 </div>
 <div>
 <h3>Docs-as-Code &amp; Migrations</h3>
@@ -80,9 +80,10 @@ microcopy, error messages, and confirmations.
 
 ### AI &amp; Agent Workflows
 
-I connected an AI agent to the YouTrack documentation repositories and codebase
-through MCP, so documentation is built from the actual code. I also created
-repeatable agent skills that I and others use for documentation and microcopy.
+I connected an AI agent to the YouTrack documentation repositories and codebase,
+so documentation is built from the actual code, and used MCP to let it read and
+interact with YouTrack issues. I also created repeatable agent skills that I and
+others use for documentation and microcopy.
 
 ### Docs-as-Code &amp; Migrations
 
