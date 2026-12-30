@@ -21,7 +21,6 @@ hide:
 
 <div class="hero-actions">
 <a href="writing-samples/" class="md-button md-button--primary">View Writing Samples</a>
-<span>Available for full-time roles</span>
 </div>
 </div>
 
@@ -51,7 +50,7 @@ hide:
 </div>
 
 <div class="contact">
-<p><strong>Open to What's Next:</strong> Technical and UX writing, content and knowledge engineering, developer education, or enablement, especially where documentation meets AI (remote, hybrid, or on-site).</p>
+<p><strong>Let's Connect:</strong> I'm always glad to talk about documentation, UX writing, and AI workflows.</p>
 <div>
 <a href="https://github.com/Charles-Bishop" class="md-button">GitHub</a>
 <a href="https://www.linkedin.com/in/charles-bishop-90b5178/" class="md-button md-button--primary">LinkedIn</a>
@@ -67,7 +66,6 @@ into documentation, UX copy, and docs-as-code and AI workflows that work.
 Currently at **JetBrains (YouTrack)**.
 
 [View Writing Samples](writing-samples.md)
-**Available for full-time roles**
 
 ## What I Do
 
@@ -97,9 +95,7 @@ Information architecture, templates, and cross-functional review loops aligned
 with measurable goals like faster onboarding, clearer processes, and lower
 support load.
 
-**Open to What's Next:** Technical and UX writing, content and knowledge
-engineering, developer education, or enablement, especially where documentation
-meets AI (remote, hybrid, or on-site).
+**Let's Connect:** I'm always glad to talk about documentation, UX writing, and AI workflows.
 
 [GitHub](https://github.com/Charles-Bishop)
 [LinkedIn](https://www.linkedin.com/in/charles-bishop-90b5178/)</code></pre>
