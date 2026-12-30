@@ -73,12 +73,10 @@ Currently at **JetBrains (YouTrack)**.
 
 ### Product Documentation & UX Writing
 
-My core work is product documentation for software teams, non-software teams,
-project managers, and workspace administrators, written in Markdown and
-structured `.topic` (XML). I pair it with in-product microcopy, including error
-states and confirmations that reduce friction and keep support queues quiet. I
-also bring API documentation experience from JetBrains, Datameer, and Automation
-Hero.
+I turn complex software into product and API documentation people can actually
+use, from first setup to advanced administration, written in Markdown and
+structured XML. My UX writing carries that clarity into the interface with
+microcopy, error messages, and confirmations.
 
 ### AI &amp; Agent Workflows
 
